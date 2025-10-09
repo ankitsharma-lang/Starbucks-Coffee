@@ -8,7 +8,6 @@ export default async function Home() {
     "Entry:",
     entry.items[0].fields.cards[0].fields.callToAction.fields.redirectUrl
   );
-
   const pageData = entry.items[0];
 
   return (
