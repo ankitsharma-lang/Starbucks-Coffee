@@ -1,0 +1,39 @@
+diff --git a/node_modules/@ninetailed/experience.js-next/index.cjs.js b/node_modules/@ninetailed/experience.js-next/index.cjs.js
+index 08d1f04..a97c020 100644
+--- a/node_modules/@ninetailed/experience.js-next/index.cjs.js
++++ b/node_modules/@ninetailed/experience.js-next/index.cjs.js
+@@ -7,7 +7,7 @@ var experience_jsPluginSsr = require('@ninetailed/experience.js-plugin-ssr');
+ var experience_js = require('@ninetailed/experience.js');
+ var jsxRuntime = require('react/jsx-runtime');
+ var react = require('react');
+-var router = require('next/router');
++var router = require('next/navigation');
+ var experience_jsShared = require('@ninetailed/experience.js-shared');
+ 
+ /******************************************************************************
+diff --git a/node_modules/@ninetailed/experience.js-next/index.esm.js b/node_modules/@ninetailed/experience.js-next/index.esm.js
+index 8e29123..a78ac31 100644
+--- a/node_modules/@ninetailed/experience.js-next/index.esm.js
++++ b/node_modules/@ninetailed/experience.js-next/index.esm.js
+@@ -3,7 +3,7 @@ export * from '@ninetailed/experience.js-react';
+ export * from '@ninetailed/experience.js-plugin-ssr';
+ export { decodeExperienceVariantsMap } from '@ninetailed/experience.js';
+ import { useRef, useEffect } from 'react';
+-import { useRouter } from 'next/router';
++import { useRouter } from 'next/navigation';
+ import { logger } from '@ninetailed/experience.js-shared';
+ import { jsxs, jsx } from 'react/jsx-runtime';
+ 
+@@ -49,10 +49,10 @@ const Tracker = ({
+       }
+     };
+     handleRouteChange(router.asPath);
+-    router.events.on('routeChangeComplete', handleRouteChange);
++    router?.events?.on?.('routeChangeComplete', handleRouteChange);
+     return () => {
+       logger.debug('Ninetailed Next.js Tracker', 'Removing the route change listener, as the useEffect hook got unmounted.');
+-      router.events.off('routeChangeComplete', handleRouteChange);
++      router?.events?.off?.('routeChangeComplete', handleRouteChange);
+     };
+   }, []);
+   return null;

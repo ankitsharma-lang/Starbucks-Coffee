@@ -6,10 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "postinstall": "patch-package"
   },
   "dependencies": {
-    "@contentful/experiences-sdk-react": "7.17.6",
+    "@contentful/experiences-sdk-react": "^3.8.2",
     "@ninetailed/experience.js-next": "7.17.6",
     "@ninetailed/experience.js-plugin-insights": "7.17.6",
     "@ninetailed/experience.js-utils-contentful": "7.17.6",
@@ -24,6 +25,7 @@
     "dotenv": "^17.2.2",
     "eslint": "^9",
     "eslint-config-next": "15.4.6",
+    "patch-package": "^8.0.1",
     "tailwindcss": "^4"
   }
 }

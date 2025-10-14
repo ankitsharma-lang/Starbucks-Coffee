@@ -39,7 +39,7 @@ export default async function Home() {
           <Image
             height={500}
             width={500}
-            alt={pageData?.fields?.mainBanner?.fields?.asset?.description}
+            alt={String(pageData?.fields?.mainBanner?.fields?.asset?.description ?? pageData?.fields?.mainBanner?.fields?.asset?.title ?? '')}
             src={`https:${pageData?.fields?.mainBanner?.fields?.asset?.fields?.file?.url}` || "Landing Image"}
             className="rounded-r-xl"
           />
